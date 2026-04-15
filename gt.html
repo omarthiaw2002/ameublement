@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f8f8f8;
+}
+html, body{
+overflow-x: hidden;
+}
+/* HEADER */
+.header {
+    text-align: center;
+    padding: 20px 20px 40px;
+   
+}
+
+.header h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.header p {
+    color: #777;
+}
+
+/* GRID */
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+    padding: 40px;
+    
+}
+
+/* CARD */
+.card {
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: 0.4s ease;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+    position: relative;
+}
+
+.card:hover {
+    transform: translateY(-15px);
+}
+
+/* IMAGE */
+.imgBox {
+    overflow: hidden;
+}
+
+.imgBox img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.card:hover img {
+    transform: scale(1.1);
+}
+
+/* CONTENT */
+.content {
+    padding: 10px;
+}
+
+.content h3 {
+    margin: 0;
+}
+
+
+.content a:hover {
+    letter-spacing: 2px;
+}
+@media (max-width: 768px) {
+    .products {
+        padding: 20px;
+         gap: 30px;
+    }
+
+}
+
+/* SECTION */
+.services {
+    display: flex;
+    justify-content: center;
+    padding: 40px 15px;
+}
+
+/* CARTE */
+.service-card {
+    width: 100%;
+    max-width: 350px;
+    background: linear-gradient(180deg, #1e3c72, #2a5298, #00c6ff);
+    border-radius: 20px;
+    padding: 30px 20px;
+    text-align: center;
+    color: white;
+}
+
+/* ITEM */
+.item {
+    margin-bottom: 35px;
+}
+
+/* ICÔNES */
+.icon {
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 15px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+}
+
+/* TITRE */
+.item h3 {
+    margin: 10px 0;
+    font-size: 16px;
+    letter-spacing: 1px;
+}
+
+/* TEXTE */
+.item p {
+    font-size: 13px;
+    line-height: 1.5;
+    opacity: 0.9;
+}
+    </style>
+</head>
+<body>
+
+<header class="header">
+    <h1>Nos Collections</h1>
+    <p>Des pièces uniques pour sublimer votre intérieur</p>
+</header>
+
+<section class="products">
+
+    <div class="card">
+        <div class="imgBox">
+            <img src="https://betterhost.fr/_astro/15fce4d3-9b3f-450b-8dee-07f678af7b4c_2k87eT.webp">
+        </div>
+        <div class="content">
+            <h3>Canapé Élégance</h3>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="imgBox">
+            <img src="https://betterhost.fr/_astro/15fce4d3-9b3f-450b-8dee-07f678af7b4c_2k87eT.webp">
+        </div>
+        <div class="content">
+            <h3>Table Prestige</h3>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="imgBox">
+            <img src="https://betterhost.fr/_astro/15fce4d3-9b3f-450b-8dee-07f678af7b4c_2k87eT.webp">
+        </div>
+        <div class="content">
+            <h3>Chaise Signature</h3>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="imgBox">
+            <img src="https://betterhost.fr/_astro/15fce4d3-9b3f-450b-8dee-07f678af7b4c_2k87eT.webp">
+        </div>
+        <div class="content">
+            <h3>Canapé Élégance</h3>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="imgBox">
+            <img src="https://betterhost.fr/_astro/15fce4d3-9b3f-450b-8dee-07f678af7b4c_2k87eT.webp">
+        </div>
+        <div class="content">
+            <h3>Table Prestige</h3>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="imgBox">
+            <img src="https://betterhost.fr/_astro/15fce4d3-9b3f-450b-8dee-07f678af7b4c_2k87eT.webp">
+        </div>
+        <div class="content">
+            <h3>Chaise Signature</h3>
+        </div>
+    </div>
+</section>
+<section class="services">
+    <div class="service-card">
+
+        <div class="item">
+            <div class="icon">💬</div>
+            <h3>CONSEIL</h3>
+            <p>Une équipe polyvalente vous accompagne et vous conseille selon vos besoins.</p>
+        </div>
+
+        <div class="item">
+            <div class="icon">📦</div>
+            <h3>LIVRAISON</h3>
+            <p>Livraison et installation assurées avec soin et professionnalisme.</p>
+        </div>
+
+        <div class="item">
+            <div class="icon">🎧</div>
+            <h3>SERVICE APRÈS VENTE</h3>
+            <p>Notre équipe reste disponible pour toutes vos questions.</p>
+        </div>
+
+    </div>
+</section>
+</body>
+</html>
+</body>
+</html>
