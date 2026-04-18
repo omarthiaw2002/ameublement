@@ -559,10 +559,6 @@ document.addEventListener("click", (e) => {
 /* AUTO SLIDE */
 let autoPlay = setInterval(nextSlide, 3000); // change toutes les 3 secondes
 
-/* BONUS: pause quand souris dessus */
-document.querySelector(".container").addEventListener("mouseenter", () => {
-  clearInterval(autoPlay);
-});
 
 document.querySelector(".container").addEventListener("mouseleave", () => {
   autoPlay = setInterval(nextSlide, 3000);
